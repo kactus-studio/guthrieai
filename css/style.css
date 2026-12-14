@@ -33,6 +33,238 @@
 }
 
 /* =========================================
+   TEAM SECTION — VERSÃO COMPACTA
+   ========================================= */
+.team-section-title {
+   font-size: clamp(2.2rem, 4vw, 3.2rem);
+   font-weight: 800;
+   color: var(--tx);
+   letter-spacing: -0.02em;
+   margin-bottom: 2.2rem;
+}
+.team-col-header {
+   font-size: 0.88rem;
+   font-weight: 700;
+   text-transform: uppercase;
+   letter-spacing: 0.1em;
+   color: #096838;
+   border-bottom: 1px solid var(--bd);
+   padding-bottom: 10px;
+   margin-bottom: 1.3rem;
+}
+.team-person {
+   display: flex;
+   align-items: flex-start;
+   gap: 16px;
+   margin-bottom: 1.5rem;
+}
+.team-avatar-link {
+   display: inline-block;
+   border-radius: 50%;
+   flex-shrink: 0;
+   text-decoration: none;
+   transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.team-avatar-link:hover {
+   transform: scale(1.06);
+   box-shadow: 0 0 0 4px rgba(14, 145, 79, 0.35);
+}
+.team-avatar {
+   width: 82px;
+   height: 82px;
+   border-radius: 50%;
+   object-fit: cover;
+   display: block;
+   border: 2px solid var(--bd2);
+   background: var(--bg2);
+   color: transparent;
+   overflow: hidden;
+}
+.team-name {
+   font-size: 1.16rem;
+   font-weight: 700;
+   color: var(--tx);
+   margin-bottom: 3px;
+   line-height: 1.2;
+}
+.team-role,
+.team-role-lead {
+   font-size: 0.92rem;
+   font-weight: 600;
+   color: #0e914f;
+   margin-bottom: 5px;
+   line-height: 1.35;
+}
+.team-role-lead {
+   font-weight: 700;
+}
+.team-bio-mini {
+   font-size: 0.86rem;
+   color: var(--tx1);
+   opacity: 0.9;
+   line-height: 1.45;
+   margin: 0;
+}
+
+/* Cards horizontais compactos */
+.prior-exp-card-light {
+   background: #ffffff;
+   border: 1px solid var(--bd);
+   border-radius: 12px;
+   padding: 12px 16px;
+   color: #111;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   gap: 8px;
+}
+.prior-logo-wrapper {
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   overflow: hidden;
+}
+.prior-logo-wrapper-lg {
+   min-height: 58px;
+   padding: 2px 0;
+}
+.obe-logo {
+   width: 100%;
+   height: 56px;
+   object-fit: contain;
+   transform: scale(1.25);
+   display: block;
+}
+.kawneer-logo {
+   width: 100%;
+   height: 44px;
+   object-fit: contain;
+   display: block;
+}
+.prior-people-label {
+   font-size: 0.82rem;
+   color: #222;
+   font-weight: 600;
+   border-top: 1px solid rgba(0, 0, 0, 0.08);
+   padding-top: 7px;
+   text-align: center;
+}
+
+/* Banner inferior compacto */
+.team-ops-banner {
+   background: linear-gradient(90deg, rgba(14, 145, 79, 0.22) 0%, rgba(14, 145, 79, 0.08) 55%, rgba(14, 145, 79, 0.16) 100%);
+   border: 1px solid rgba(16, 185, 129, 0.45);
+   border-radius: 12px;
+   padding: 12px 24px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 18px;
+   margin-top: 1.6rem;
+   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+   flex-wrap: wrap;
+}
+.team-ops-metric {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   padding-right: 18px;
+   border-right: 1px solid rgba(16, 185, 129, 0.35);
+}
+.team-ops-icon {
+   width: 42px;
+   height: 42px;
+   border-radius: 50%;
+   background: #0e914f;
+   color: #ffffff;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-shrink: 0;
+   font-size: 1rem;
+   box-shadow: 0 0 0 5px rgba(14, 145, 79, 0.22);
+}
+.team-ops-number {
+   font-size: 1.65rem;
+   font-weight: 800;
+   line-height: 1;
+   color: #34d399;
+   font-family: 'Manrope', sans-serif;
+   letter-spacing: -0.02em;
+}
+.team-ops-number span {
+   font-size: 0.72rem;
+   font-weight: 700;
+   color: #a7f3d0;
+   display: block;
+   text-transform: uppercase;
+   letter-spacing: 0.08em;
+   margin-top: 3px;
+}
+.team-ops-text {
+   font-size: 0.92rem;
+   line-height: 1.4;
+   font-weight: 500;
+   color: var(--tx);
+   max-width: 560px;
+}
+.team-ops-text strong {
+   color: #34d399;
+   font-weight: 700;
+}
+body:not(.lm) .team-ops-banner {
+   color: #d1fae5;
+}
+
+@media (max-width: 1199px) {
+   .team-avatar {
+      width: 76px;
+      height: 76px;
+   }
+}
+@media (max-width: 767px) {
+   .team-ops-banner {
+      padding: 14px 18px;
+      text-align: center;
+   }
+   .team-ops-metric {
+      border-right: none;
+      border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+      padding-right: 0;
+      padding-bottom: 10px;
+      width: 100%;
+      justify-content: center;
+   }
+   .team-ops-text {
+      font-size: 0.88rem;
+   }
+}
+@media (max-width: 576px) {
+   .team-avatar {
+      width: 68px;
+      height: 68px;
+   }
+   .team-name {
+      font-size: 1.08rem;
+   }
+   .team-role,
+   .team-role-lead {
+      font-size: 0.88rem;
+   }
+   .team-bio-mini {
+      font-size: 0.82rem;
+   }
+   .obe-logo {
+      height: 44px;
+      transform: scale(1.15);
+   }
+   .kawneer-logo {
+      height: 34px;
+   }
+}
+
+/* =========================================
    ESTILO DO CARROSSEL DE CLIENTES (LOGOS)
    ========================================= */
 
