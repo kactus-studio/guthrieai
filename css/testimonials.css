@@ -56,6 +56,38 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* =========================================
+   TEXTOS CUSTOMIZADOS (FILTROS / DARK-LIGHT)
+   ========================================= */
+.text-custom-filter {
+   color: #ffffff !important;
+}
+body.lm .text-custom-filter {
+   color: #096838 !important;
+}
+
+/* =========================================
+   THUMBNAIL DO VÍDEO EM DESTAQUE (16:9)
+   ========================================= */
+.featured-video-thumb {
+   aspect-ratio: 16 / 9;
+   object-fit: cover;
+   display: block;
+   width: 100%;
+   height: auto;
+}
+
+/* Mobile: respeita a proporção 16:9 e remove min-height herdado */
+@media (max-width: 767px) {
+   .video-thumbnail-wrapper {
+      min-height: 0 !important;
+   }
+   .featured-video-thumb {
+      min-height: 0 !important;
+      aspect-ratio: 16 / 9;
+   }
+}
+
 /* ============================================================
    ESTILOS BASE E UTILITÁRIOS
    ============================================================ */
