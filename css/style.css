@@ -333,6 +333,43 @@ body:not(.lm) .team-ops-banner {
 }
 
 /* =========================================
+   SUCCESS STORIES — THUMBNAIL RESPONSIVA
+   ========================================= */
+.success-thumb-wrapper {
+   border: 1px solid rgba(255, 255, 255, 0.1);
+   background: var(--bg2);
+   line-height: 0;
+}
+
+.success-video-thumb {
+   display: block;
+   width: 100%;
+   height: auto;
+   aspect-ratio: 16 / 9;
+   object-fit: cover;
+   opacity: 0.9;
+   transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+a:hover .success-video-thumb {
+   transform: scale(1.03);
+   opacity: 1;
+}
+
+/* Mobile: garante imagem inteira sem corte e sem altura forçada */
+@media (max-width: 767px) {
+   .success-thumb-wrapper {
+      min-height: 0 !important;
+   }
+   .success-video-thumb {
+      min-height: 0 !important;
+      height: auto !important;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+   }
+}
+
+/* =========================================
    ESTILO DO CARROSSEL DE CLIENTES (LOGOS)
    ========================================= */
 
