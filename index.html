@@ -59,6 +59,104 @@
       gtag('js', new Date());
       gtag('config', 'G-KY9X582TDV');
       </script>
+
+      <style>
+         /* =====================================================
+            LIGHT MODE OVERRIDES — garante contraste em textos,
+            ícones, bordas e cards que usam tons claros no dark
+            ===================================================== */
+         body.lm {
+            --tx1: #334155;
+         }
+
+         /* Títulos e destaques em verde neon no dark -> verde escuro no light */
+         body.lm .gt,
+         body.lm .team-section-sub strong,
+         body.lm .team-bio-btn,
+         body.lm .team-role,
+         body.lm .team-role-lead {
+            color: #096838 !important;
+         }
+         body.lm .team-role,
+         body.lm .team-role-lead {
+            color: #0e6b3a !important;
+         }
+
+         /* Cabeçalhos das colunas */
+         body.lm .team-col-header {
+            color: #096838 !important;
+            border-bottom-color: rgba(9, 104, 56, 0.25) !important;
+         }
+         body.lm .team-name {
+            color: #0f1a0f !important;
+         }
+
+         /* Banner 70+ Architects & Engineers */
+         body.lm .team-ops-banner {
+            background: linear-gradient(90deg, rgba(9, 104, 56, 0.14) 0%, rgba(9, 104, 56, 0.06) 55%, rgba(9, 104, 56, 0.12) 100%) !important;
+            border-color: rgba(9, 104, 56, 0.35) !important;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+         }
+         body.lm .team-ops-icon {
+            background: #096838 !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 0 5px rgba(9, 104, 56, 0.16) !important;
+         }
+         body.lm .team-ops-number {
+            color: #096838 !important;
+         }
+         body.lm .team-ops-number span {
+            color: #0e5a32 !important;
+         }
+         body.lm .team-ops-text {
+            color: #0f1a0f !important;
+         }
+         body.lm .team-ops-text strong {
+            color: #096838 !important;
+         }
+
+         /* Modal de bio da equipe */
+         body.lm .team-bio-modal {
+            background: #ffffff !important;
+            border-color: rgba(9, 104, 56, 0.35) !important;
+            color: #0f1a0f !important;
+         }
+         body.lm .team-bio-modal .team-bio-text {
+            color: #334155 !important;
+         }
+         body.lm .team-bio-modal .btn-close-white {
+            filter: invert(1) grayscale(100%) brightness(0);
+         }
+
+         /* Cards translúcidos de Customer Success e What you get */
+         body.lm #success-stories .gc,
+         body.lm #demo-video .row > div > div[style*="background: rgba(255,255,255,0.03)"] {
+            background: #ffffff !important;
+            border-color: rgba(9, 104, 56, 0.18) !important;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+         }
+
+         /* Ícones de check no What you get */
+         body.lm #demo-video .fa-circle-check {
+            color: #096838 !important;
+         }
+
+         /* Callout "Want to see it on one of your bids?" */
+         body.lm #demo-video .rounded-3[style*="background: rgba(9, 104, 56, 0.14)"] {
+            background: #e9f3ef !important;
+            border-color: rgba(9, 104, 56, 0.35) !important;
+         }
+
+         /* Textos fortes dentro dos cards do What you get */
+         body.lm #demo-video strong {
+            color: #0f1a0f !important;
+         }
+
+         /* Botão "See how it works" / tema claro */
+         body.lm .boc.btn {
+            color: #0f1a0f;
+         }
+      </style>
    </head>
 
    <body>
@@ -164,8 +262,8 @@
                      <span class="gt">built for glazing.</span>
                   </h1>
 
-                  <p class="mx-auto afu" style="max-width:780px;font-size:clamp(.95rem,1.8vw,1.2rem);color:#e2e8f0;margin-bottom:28px;animation-delay:.2s; line-height: 1.6;">
-                     GuthrieAI pairs an AI Apprentice with a human Estimating Agent Manager for takeoffs, RFIs and RFQs. <strong style="color: #ffffff;">Your estimator keeps every decision.</strong>
+                  <p class="mx-auto afu" style="max-width:780px;font-size:clamp(.95rem,1.8vw,1.2rem);color:var(--tx1);margin-bottom:28px;animation-delay:.2s; line-height: 1.6;">
+                     GuthrieAI pairs an AI Apprentice with a human Estimating Agent Manager for takeoffs, RFIs and RFQs. <strong style="color: var(--tx);">Your estimator keeps every decision.</strong>
                   </p>
 
                   <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap afu" style="animation-delay:.28s">
@@ -262,7 +360,7 @@
                         <div class="col-md-6">
                            <div class="gc p-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px;">
                               <div class="text-success mb-2"><i class="fa-solid fa-quote-left fs-3 opacity-50"></i></div>
-                              <p class="text-white" style="font-size: 0.95rem; line-height: 1.6;">"If you’re not using GuthrieAI, you might as well hit the bricks, ’cause you’re just not gonna keep up"</p>
+                              <p style="color: var(--tx); font-size: 0.95rem; line-height: 1.6;">"If you’re not using GuthrieAI, you might as well hit the bricks, ’cause you’re just not gonna keep up"</p>
                               <div class="mt-3">
                                  <div class="fw-bold" style="color: var(--tx1); font-size: 0.9rem;">Glass and Metals</div>
                                  <div class="small" style="color: #096838;">Improved Bidding Efficiency</div>
@@ -273,7 +371,7 @@
                         <div class="col-md-6">
                            <div class="gc p-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px;">
                               <div class="text-success mb-2"><i class="fa-solid fa-quote-left fs-3 opacity-50"></i></div>
-                              <p class="text-white" style="font-size: 0.95rem; line-height: 1.6;">"I’m so far in front of things now with GuthrieAI, where before I was always behind"</p>
+                              <p style="color: var(--tx); font-size: 0.95rem; line-height: 1.6;">"I’m so far in front of things now with GuthrieAI, where before I was always behind"</p>
                               <div class="mt-3">
                                  <div class="fw-bold" style="color: var(--tx1); font-size: 0.9rem;">Cantex Glass and Metals</div>
                                  <div class="small" style="color: #096838;">150% Recommendation Rate</div>
@@ -609,107 +707,7 @@
          </section>
 
          <!-- 7. WHO DOES WHAT + HOW IT WORKS -->
-         <!-- <section id="who-does-what" class="py-5" style="background-color: var(--bg1); border-top: 1px solid var(--bd);">
-            <div class="container">
-               <div class="text-center mb-5">
-                  <span class="slbl" style="color: #096838; font-weight: 600; text-transform: uppercase; letter-spacing: .12em;">Who Does What</span>
-                  <h2 class="stitle" style="font-weight: 700; margin-top: 10px;">You decide. We prepare. AI executes.</h2>
-                  <p class="ssub mx-auto" style="color: var(--tx1); max-width: 650px;">
-                     Clear division of labor. You keep strategy and final decision, <br>our EAMs and AI handle everything else.
-                  </p>
-               </div>
-
-               <div class="row g-3 g-md-4 mb-5">
-                  <div class="col-md-4">
-                     <div class="p-4 h-100" style="background: rgba(14, 145, 79, 0.08); border: 1px solid rgba(14, 145, 79, 0.25); border-radius: 16px;">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                           <div style="width: 40px; height: 40px; border-radius: 50%; background: #0e914f; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.05rem; flex-shrink: 0;">1</div>
-                           <h5 class="mb-0 fw-bold" style="color: var(--tx);">Forward the invite</h5>
-                        </div>
-                        <p class="mb-0" style="color: var(--tx1); font-size: 0.92rem; line-height: 1.5;">
-                           Send the GC's ITB to <a href="contact.html"><strong style="color: #34d399;">us</strong></a>. Nothing to install. Nothing to learn.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="p-4 h-100" style="background: rgba(14, 145, 79, 0.08); border: 1px solid rgba(14, 145, 79, 0.25); border-radius: 16px;">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                           <div style="width: 40px; height: 40px; border-radius: 50%; background: #0e914f; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.05rem; flex-shrink: 0;">2</div>
-                           <h5 class="mb-0 fw-bold" style="color: var(--tx);">We build the answer key</h5>
-                        </div>
-                        <p class="mb-0" style="color: var(--tx1); font-size: 0.92rem; line-height: 1.5;">
-                           Your EAM + AI Apprentice return the 30-min scope, takeoffs, RFIs, quotes, and bidform.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="p-4 h-100" style="background: rgba(14, 145, 79, 0.08); border: 1px solid rgba(14, 145, 79, 0.25); border-radius: 16px;">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                           <div style="width: 40px; height: 40px; border-radius: 50%; background: #0e914f; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.05rem; flex-shrink: 0;">3</div>
-                           <h5 class="mb-0 fw-bold" style="color: var(--tx);">You decide & close</h5>
-                        </div>
-                        <p class="mb-0" style="color: var(--tx1); font-size: 0.92rem; line-height: 1.5;">
-                           Your estimator reviews, applies pricing strategy, and closes the deal.
-                        </p>
-                     </div>
-                  </div>
-               </div>
-
-               <div class="row g-4 justify-content-center">
-
-                  <div class="col-lg-4 col-md-6">
-                     <div class="gc p-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; border-top: 4px solid #0f5132;">
-                        <div class="d-flex align-items-center gap-3 mb-4 border-bottom border-secondary border-opacity-25 pb-3">
-                           <div style="width: 46px; height: 46px; border-radius: 12px; background: rgba(15, 81, 50, 0.15); display: flex; align-items: center; justify-content: center;">
-                              <i class="fa-solid fa-user-tie" style="color: #0f5132; font-size: 1.2rem;"></i>
-                           </div>
-                           <h4 class="mb-0" style="color: var(--tx1); font-weight: 700;">You</h4>
-                        </div>
-                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3" style="color: var(--tx1); font-size: 0.95rem;">
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #0f5132; font-size: 6px; margin-top: 7px;"></i><span>Review the 30-min scope report — <strong>bid or not bid?</strong></span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #0f5132; font-size: 6px; margin-top: 7px;"></i><span>Click <strong>Run takeoff</strong></span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #0f5132; font-size: 6px; margin-top: 7px;"></i><span>Set <strong>Budget or Quote</strong> per vendor group</span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #0f5132; font-size: 6px; margin-top: 7px;"></i><span>Review pricing & <strong>close the deal</strong></span></li>
-                        </ul>
-                     </div>
-                  </div>
-
-                  <div class="col-lg-4 col-md-6">
-                     <div class="gc p-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; border-top: 4px solid #096838;">
-                        <div class="d-flex align-items-center gap-3 mb-4 border-bottom border-secondary border-opacity-25 pb-3">
-                           <div style="width: 46px; height: 46px; border-radius: 12px; background: rgba(9, 104, 56, 0.15); display: flex; align-items: center; justify-content: center;">
-                              <i class="fa-solid fa-headset" style="color: #096838; font-size: 1.2rem;"></i>
-                           </div>
-                           <h4 class="mb-0" style="color: var(--tx1); font-weight: 700;">Our Dedicated EAMs</h4>
-                        </div>
-                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3" style="color: var(--tx1); font-size: 0.95rem;">
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #096838; font-size: 6px; margin-top: 7px;"></i><span>Review AI decisions: <strong>valid / update / send to RFI</strong></span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #096838; font-size: 6px; margin-top: 7px;"></i><span>Quote on behalf of partner vendors</span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #096838; font-size: 6px; margin-top: 7px;"></i><span>Your single point of contact — always accountable</span></li>
-                        </ul>
-                     </div>
-                  </div>
-
-                  <div class="col-lg-4 col-md-6">
-                     <div class="gc p-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; border-top: 4px solid #198754;">
-                        <div class="d-flex align-items-center gap-3 mb-4 border-bottom border-secondary border-opacity-25 pb-3">
-                           <div style="width: 46px; height: 46px; border-radius: 12px; background: rgba(25, 135, 84, 0.15); display: flex; align-items: center; justify-content: center;">
-                              <i class="fa-solid fa-robot" style="color: #198754; font-size: 1.2rem;"></i>
-                           </div>
-                           <h4 class="mb-0" style="color: var(--tx1); font-weight: 700;">AI Apprentice</h4>
-                        </div>
-                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3" style="color: var(--tx1); font-size: 0.9rem;">
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #198754; font-size: 6px; margin-top: 7px;"></i><span>Drafts the <strong>30-min scope report</strong> from the ITB</span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #198754; font-size: 6px; margin-top: 7px;"></i><span>Runs full takeoff in ~1 hour · logs every decision</span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #198754; font-size: 6px; margin-top: 7px;"></i><span>Drafts RFIs · updates takeoff with GC answers</span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #198754; font-size: 6px; margin-top: 7px;"></i><span>Sends RFQs · levels quotes · prices budget groups</span></li>
-                           <li class="d-flex align-items-start gap-2"><i class="fa-solid fa-circle" style="color: #198754; font-size: 6px; margin-top: 7px;"></i><span>Generates bidform + proposal · submits to GC · logs won/lost</span></li>
-                        </ul>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </section> -->
+         <!-- (comentado conforme enviado) -->
 
          <!-- 8. DEMO VIDEO + WHAT YOU GET -->
          <section id="demo-video" class="container-fluid py-5" style="background-color: var(--bg1); border-top: 1px solid var(--bd);">
@@ -804,7 +802,7 @@
                         <!-- CALLOUT COMPACTO -->
                         <div class="mt-4 p-3 p-md-4 rounded-3 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3" style="background: rgba(9, 104, 56, 0.14); border: 1px solid rgba(52, 211, 153, 0.35);">
                            <div>
-                              <div class="fw-bold mb-1" style="color: #ffffff; font-size: 1.05rem;">Want to see it on one of your bids?</div>
+                              <div class="fw-bold mb-1" style="color: var(--tx); font-size: 1.05rem;">Want to see it on one of your bids?</div>
                               <div style="color: var(--tx1); font-size: 0.92rem; line-height: 1.45;">
                                  Send us a live ITB and we’ll set up a walkthrough — in person or virtual.
                               </div>
@@ -1020,7 +1018,6 @@
             subtree: true
          });
 
-         // Fallback caso o map-live.js rode após o DOMContentLoaded
          window.addEventListener('load', syncProjectsCount);
          setTimeout(syncProjectsCount, 1500);
       });
