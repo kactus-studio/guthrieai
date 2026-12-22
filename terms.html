@@ -9,7 +9,6 @@
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
       <link rel="canonical" href="https://www.guthrieai.com/terms-of-service.html">
 
-      <!-- Open Graph / Social Meta Tags -->
       <meta property="og:locale" content="en_US">
       <meta property="og:type" content="website">
       <meta property="og:title" content="GuthrieAI | Terms of Service">
@@ -18,7 +17,6 @@
       <meta property="og:site_name" content="GuthrieAI">
       <meta property="og:image" content="https://www.guthrieai.com/img/apple-touch-icon1.png">
 
-      <!-- Twitter Card Data -->
       <meta name="twitter:card" content="summary_large_image">
       <meta name="twitter:title" content="GuthrieAI | Terms of Service">
       <meta name="twitter:description" content="Read the GuthrieAI Terms of Service governing the use of our AI-powered preconstruction and bid management platform.">
@@ -41,25 +39,18 @@
       }
       </script>
 
-      <!-- Bootstrap 5.3 -->
       <link href="css/bootstrap.min.css" rel="stylesheet"/>
-      <!-- AOS -->
       <link href="css/aos.css" rel="stylesheet"/>
-      <!-- Swiper -->
       <link href="css/swiper-bundle.min.css" rel="stylesheet"/>
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
       <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-      <!-- all min css -->
       <link rel="stylesheet" href="css/all.min.css"/>
-      <!-- magnific CSS -->
       <link rel="stylesheet" href="css/magnific-popup.css"/>
-      <!-- Style CSS -->
       <link rel="stylesheet" href="css/style.css" />
       <meta name="adopt-website-id" content="f86201bb-1e28-4e3f-a125-8c6868e2966b" />
       <script src="//tag.goadopt.io/injector.js?website_code=f86201bb-1e28-4e3f-a125-8c6868e2966b"
       class="adopt-injector"></script>
 
-      <!-- Google tag (gtag.js) -->
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-KY9X582TDV"></script>
       <script>
       window.dataLayer = window.dataLayer || [];
@@ -110,6 +101,39 @@
         }
         .cookie-table th { background: rgba(9, 104, 56, 0.12); font-weight: 700; }
         .cookie-table code { color: #096838; font-size: .8rem; }
+
+        .legal-sidebar-card {
+          background-color: #000 !important;
+          border: 1px solid rgba(255, 255, 255, 0.2) !important;
+        }
+        .legal-sidebar-title {
+          color: #fff !important;
+          border-bottom-color: rgba(255, 255, 255, 0.2) !important;
+        }
+        .legal-sidebar-link {
+          color: #0d8f4e !important;
+          transition: color .2s;
+        }
+        .legal-sidebar-link:hover {
+          color: #10B981 !important;
+        }
+        body.lm .legal-sidebar-card,
+        html.lm .legal-sidebar-card,
+        #htmlRoot.lm .legal-sidebar-card {
+          background-color: #fff !important;
+          border-color: rgba(0, 0, 0, 0.15) !important;
+        }
+        body.lm .legal-sidebar-title,
+        html.lm .legal-sidebar-title,
+        #htmlRoot.lm .legal-sidebar-title {
+          color: var(--tx1) !important;
+          border-bottom-color: rgba(0, 0, 0, 0.15) !important;
+        }
+        body.lm .legal-sidebar-link,
+        html.lm .legal-sidebar-link,
+        #htmlRoot.lm .legal-sidebar-link {
+          color: #096838 !important;
+        }
       </style>
    </head>
 <body>
@@ -120,7 +144,6 @@
    </button>
       <script>
       if (window.location.pathname.endsWith('.html')) {
-        // Substitui .html por nada no final da URL
         var cleanUrl = window.location.pathname.replace('.html', '');
         window.history.replaceState(null, '', cleanUrl);
       }
@@ -191,7 +214,6 @@
    </div>
 </nav>
 
-<!-- MENU MOBILE DROPDOWN -->
 <div id="mbmenu" style="display: none;">
    <a href="about-us.html" class="nav-link d-block py-3">About Us</a>
    <a href="pricing.html#roi-analysis" class="nav-link d-block py-3 border-bottom" style="border-color:var(--bd)!important">ROI Analysis</a>
@@ -392,21 +414,14 @@ if (mbToggler && mbMenu) {
 
           <h2 id="section-19">19. Miscellaneous</h2>
           <p>These Terms constitute the entire agreement between you and Guthrie AI regarding the Service and supersede any prior agreements. If any provision is found unenforceable, the remaining provisions will remain in full effect. Our failure to enforce any right is not a waiver of that right. You may not assign these Terms without our prior written consent; we may assign them in connection with a merger, acquisition, or sale of assets.</p>
-
-          <!-- <h2 id="section-20">20. Contact Us</h2>
-          <p>If you have questions about these Terms, please contact us:</p>
-          <ul>
-            <li>Email: <a href="mailto:legal@guthrieai.com">legal@guthrieai.com</a></li>
-            <li>Website: <a href="https://www.guthrieai.com">www.guthrieai.com</a></li>
-          </ul> -->
         </article>
       </div>
 
       <!-- SIDEBAR STICKY -->
       <div class="col-lg-4">
         <div class="sticky-top" style="top: 100px; z-index: 10;">
-          <div class="card bg-black border border-secondary border-opacity-25 rounded-4 p-4 shadow-lg mb-4">
-            <h4 class="h5 fw-bold text-white mb-3 border-bottom border-secondary border-opacity-25 pb-3">
+          <div class="card legal-sidebar-card rounded-4 p-4 shadow-lg mb-4">
+            <h4 class="h5 fw-bold mb-3 border-bottom pb-3 legal-sidebar-title">
               On this page
             </h4>
             <ul class="toc-list">
@@ -432,15 +447,14 @@ if (mbToggler && mbMenu) {
               <li><a href="#section-17">17. Governing Law</a></li>
               <li><a href="#section-18">18. Changes</a></li>
               <li><a href="#section-19">19. Miscellaneous</a></li>
-              <!-- <li><a href="#section-20">20. Contact Us</a></li> -->
             </ul>
           </div>
 
-          <div class="card bg-black border border-secondary border-opacity-25 rounded-4 p-4 shadow-lg">
-            <h5 class="fw-bold text-white h6 mb-3">Related Policies</h5>
+          <div class="card legal-sidebar-card rounded-4 p-4 shadow-lg">
+            <h5 class="fw-bold h6 mb-3 legal-sidebar-title">Related Policies</h5>
             <div class="d-flex flex-column gap-2">
-              <a href="privacy.html" class="text-decoration-none" style="color:#096838;">→ Privacy Policy</a>
-              <a href="cookie.html" class="text-decoration-none" style="color:#096838;">→ Cookie Policy</a>
+              <a href="privacy.html" class="text-decoration-none legal-sidebar-link">→ Privacy Policy</a>
+              <a href="cookie.html" class="text-decoration-none legal-sidebar-link">→ Cookie Policy</a>
             </div>
           </div>
         </div>
@@ -465,24 +479,20 @@ if (mbToggler && mbMenu) {
                      </div>
                   </div>
                   <div class="col-6 col-md-2 fcol">
-                     <!-- <h5 style="color:#096838;">Product</h5> -->
                      <span class="slbl" style="color: #096838; font-weight: 600; text-transform: uppercase; letter-spacing: .12em;">Product</span>
                      <a href="pricing.html#roi-analysis">ROI Analysis</a><a href="index.html#integrations">Integrations</a><a href="pricing.html">Pricing</a>
                   </div>
                   <div class="col-6 col-md-2 fcol">
-                     <!-- <h5 style="color:#096838;">Company</h5> -->
                       <span class="slbl" style="color: #096838; font-weight: 600; text-transform: uppercase; letter-spacing: .12em;">Company</span>
                      <a href="index.html#aboutus">About Us</a><a href="testimonials.html">Client Testimonials</a><a href="https://www.linkedin.com/company/guthrie-ai/jobs/" target="_blank">Careers</a><a href="contact.html" target="_blank">Contact</a>
                   </div>
                   <div class="col-6 col-md-2 fcol">
-                     <!-- <h5 style="color:#096838;">Company</h5> -->
                       <span class="slbl" style="color: #096838; font-weight: 600; text-transform: uppercase; letter-spacing: .12em;">Legal</span>
                         <a href="#">Terms of Service</a>
                         <a href="privacy.html">Privacy Policy</a>
                         <a href="cookie.html">Cookie Policy</a>
                   </div>
                   <div class="col-6 col-md-2 fcol">
-                     <!-- <h5 style="color:#096838;">Proud Member of</h5> -->
                      <span class="slbl" style="color: #096838; font-weight: 600; text-transform: uppercase; letter-spacing: .12em;">Proud Member of</span>
                         <a href="https://www.glass.org/" target="_blank" rel="noopener noreferrer"><img src="img/clients/client-9.png" 
                            alt="National Glass Association" 
@@ -557,7 +567,6 @@ document.addEventListener('DOMContentLoaded', function () {
         return;
     }
 
-    // Verifica .lm em QUALQUER um dos elementos possíveis
     function isLightMode() {
         const htmlRoot = document.getElementById('htmlRoot');
         return (
@@ -576,10 +585,8 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // 1. Roda na carga inicial
     updateKactusLogo();
 
-    // 2. Observa mudanças de classe em html, body e #htmlRoot
     const observer = new MutationObserver(updateKactusLogo);
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
     observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
@@ -588,7 +595,6 @@ document.addEventListener('DOMContentLoaded', function () {
         observer.observe(htmlRoot, { attributes: true, attributeFilter: ['class'] });
     }
 
-    // 3. Fallback extra: também atualiza após cliques nos botões de tema
     document.querySelectorAll('#thbtn, .theme-mobile-btn').forEach(btn => {
         btn.addEventListener('click', () => setTimeout(updateKactusLogo, 60));
     });
