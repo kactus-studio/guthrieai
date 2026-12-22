@@ -32,6 +32,133 @@
   box-sizing: border-box;
 }
 
+/* ============================================================
+   LIGHT MODE — CORREÇÃO DE CONTRASTE (TEAM / WHAT YOU GET / ETC.)
+   ============================================================ */
+
+/* Garante variável de texto secundária no light mode */
+.lm {
+   --tx1: #334155;
+}
+
+/* Textos verdes claros da seção Team -> verde escuro no light mode */
+.lm .team-section-sub strong,
+.lm .team-role,
+.lm .team-role-lead,
+.lm .team-bio-btn,
+.lm .team-linkedin-btn,
+.lm .team-ops-number,
+.lm .team-ops-text strong {
+   color: #096838 !important;
+}
+
+.lm .team-role,
+.lm .team-role-lead {
+   color: #0e6b3a !important;
+}
+
+/* Nome das pessoas e textos gerais */
+.lm .team-name {
+   color: #0f1a0f !important;
+}
+
+/* Cabeçalhos das colunas */
+.lm .team-col-header {
+   color: #096838 !important;
+   border-bottom-color: rgba(9, 104, 56, 0.25) !important;
+}
+
+/* Banner 70+ Architects & Engineers */
+.lm .team-ops-banner {
+   background: linear-gradient(90deg, rgba(9, 104, 56, 0.12) 0%, rgba(9, 104, 56, 0.05) 55%, rgba(9, 104, 56, 0.10) 100%) !important;
+   border-color: rgba(9, 104, 56, 0.35) !important;
+   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6) !important;
+}
+
+.lm .team-ops-icon {
+   background: #096838 !important;
+   color: #ffffff !important;
+   box-shadow: 0 0 0 5px rgba(9, 104, 56, 0.12) !important;
+}
+
+.lm .team-ops-number {
+   color: #096838 !important;
+}
+
+.lm .team-ops-number span {
+   color: #0e5a32 !important;
+}
+
+.lm .team-ops-text {
+   color: #0f1a0f !important;
+}
+
+.lm .team-ops-text strong {
+   color: #096838 !important;
+}
+
+/* Avatar hover no light mode */
+.lm .team-avatar-link:hover {
+   box-shadow: 0 0 0 4px rgba(9, 104, 56, 0.25) !important;
+}
+
+/* Modal de bio no light mode */
+.lm .team-bio-modal {
+   background: #ffffff !important;
+   border-color: rgba(9, 104, 56, 0.35) !important;
+   color: #0f1a0f !important;
+}
+
+.lm .team-bio-modal .team-name {
+   color: #0f1a0f !important;
+}
+
+.lm .team-bio-modal .team-bio-text {
+   color: #334155 !important;
+}
+
+.lm .team-bio-modal .btn-close-white {
+   filter: invert(1) grayscale(100%) brightness(0) !important;
+}
+
+.lm .team-linkedin-btn {
+   color: #096838 !important;
+   border-color: rgba(9, 104, 56, 0.35) !important;
+}
+
+.lm .team-linkedin-btn:hover {
+   background: rgba(9, 104, 56, 0.10) !important;
+   color: #0f1a0f !important;
+}
+
+/* Ícones de check do "What you get" */
+.lm #demo-video .fa-circle-check {
+   color: #096838 !important;
+}
+
+/* Callout do Demo Video no light mode */
+.lm #demo-video .rounded-3[style*="background: rgba(9, 104, 56, 0.14)"] {
+   background: #e9f3ef !important;
+   border-color: rgba(9, 104, 56, 0.35) !important;
+}
+
+/* Cards translúcidos do Customer Success no light mode */
+.lm #success-stories .gc {
+   background: #ffffff !important;
+   border-color: rgba(9, 104, 56, 0.18) !important;
+   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Textos brancos que possam ter ficado inline no light mode */
+.lm #success-stories .gc p,
+.lm #success-stories .gc .fw-bold {
+   color: #0f1a0f !important;
+}
+
+.lm #demo-video strong {
+   color: #0f1a0f !important;
+}
+
 /* =========================================
    TEAM SECTION — 3 COLUNAS + BANNER HORIZONTAL
    ========================================= */
