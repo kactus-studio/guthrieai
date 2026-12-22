@@ -99,6 +99,10 @@
           color: #096838; background: rgba(9, 104, 56, 0.08);
           border-left-color: #198754;
         }
+        .toc-list .toc-sub a {
+          padding-left: 1.2rem;
+          font-size: .82rem;
+        }
         .cookie-table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .85rem; }
         .cookie-table th, .cookie-table td {
           border: 1px solid rgba(255,255,255,0.1);
@@ -314,9 +318,19 @@ if (mbToggler && mbMenu) {
           <h2 id="section-5">5. Free Trials</h2>
           <p>We may offer free trial periods at our discretion. Trial periods are limited to one per customer unless otherwise agreed in writing. At the end of a free trial, your subscription will convert to a paid subscription unless you cancel before the trial expires. We may modify or terminate free trial offers at any time without notice.</p>
 
-          <h2 id="section-6">6. Customer Content and Data Ownership</h2>
-          <p>You retain all rights, title, and interest in the documents, drawings, project data, pricing, and other materials you upload, submit, or otherwise provide to the Service ("Customer Content"). You grant Guthrie AI a non-exclusive, worldwide, royalty-free license to access, process, store, and use Customer Content solely to provide the Service and to improve the accuracy and performance of our AI systems on an aggregated, de-identified basis.</p>
+          <h2 id="section-6">6. Customer Content, Data Ownership, and AI Model Training</h2>
+          <p>You retain all rights, title, and interest in the documents, drawings, project data, pricing, and other materials you upload, submit, or otherwise provide to the Service ("Customer Content").</p>
+          <p>As further described in Sections 6.1 through 6.3, you grant Guthrie AI a non-exclusive, worldwide, royalty-free license to access, process, store, and use Customer Content (a) to provide the Service and (b) to train, fine-tune, test, and evaluate Guthrie AI's artificial intelligence ("AI") models.</p>
           <p>You represent and warrant that you have all necessary rights and permissions to upload Customer Content and that doing so does not violate any third-party rights, confidentiality obligations, or applicable laws. You are solely responsible for the accuracy and completeness of Customer Content.</p>
+
+          <h3 id="section-6-1">6.1 AI Model Training</h3>
+          <p>To the extent you have the right to do so, you grant Guthrie AI a nonexclusive license during the term of these Terms to copy and process drawings, plans, specifications, and related project data supplied by or for you, together with Guthrie AI's markups, corrections, and Work Product (collectively, "Project Materials"). Guthrie AI may use Project Materials to produce, verify, and improve Work Product for you, and to train, fine-tune, test, and evaluate Guthrie AI's artificial intelligence ("AI") models for use across clients.</p>
+
+          <h3 id="section-6-2">6.2 AI Service Providers</h3>
+          <p>Guthrie AI may share Project Materials with AI providers and their subprocessors only as reasonably necessary for the purposes described in Section 6.1. Providers may include OpenAI, Anthropic, Google (Gemini), Microsoft (Azure), and AI routing services.</p>
+
+          <h3 id="section-6-3">6.3 Shared Model Improvements</h3>
+          <p>As between the parties, Guthrie AI owns the models it develops and improvements to those models. Guthrie AI may use the improved models for other clients during and after the term of these Terms. Guthrie AI shall not disclose your drawings or other confidential information to other clients, including through model outputs.</p>
 
           <h2 id="section-7">7. AI-Generated Output</h2>
           <p>The Service uses artificial intelligence and machine learning to generate summaries, takeoffs, RFIs, proposals, and other outputs ("AI Output"). While we take reasonable measures to ensure quality and accuracy, AI Output is provided for informational and assistive purposes only and must be reviewed by a qualified human before being relied upon for bidding, pricing, or contractual decisions.</p>
@@ -351,15 +365,6 @@ if (mbToggler && mbMenu) {
 
           <h2 id="section-11">11. Third-Party Services and Integrations</h2>
           <p>The Service may integrate with third-party products and services (such as Building Connected, Bluebeam, SharePoint, Logikal, WinBidPro, email providers, and calendar services). Your use of third-party services is subject to their own terms and privacy policies. We are not responsible for the availability, functionality, security, or practices of third-party services.</p>
-
-          <h3 id="section-11-1">11.1 AI Model Training</h3>
-          <p>To the extent Client has the right to do so, Client grants GAI a nonexclusive license during this Agreement to copy and process drawings, plans, specifications and related project data supplied by or for Client, together with GAI's markups, corrections and Work Product (collectively, "Project Materials"). GAI may use Project Materials to produce, verify and improve Work Product for Client and to train, fine-tune, test and evaluate GAI's artificial intelligence ("AI") models for use across clients.</p>
-
-          <h3 id="section-11-2">11.2 AI Service Providers</h3>
-          <p>GAI may share Project Materials with AI providers and their subprocessors only as reasonably necessary for the purposes in Section 11.4. Providers may include OpenAI, Anthropic, Google (Gemini), Microsoft (Azure) and AI routing services.</p>
-
-          <h3 id="section-11-3">11.3 Shared Model Improvements</h3>
-          <p>As between the Parties, GAI owns the models it develops and improvements to those models. GAI may use the improved models for other clients during and after this Agreement. GAI shall not disclose Client's drawings or other confidential information to other clients, including through model outputs.</p>
 
           <h2 id="section-12">12. Service Availability and Support</h2>
           <p>We strive to make the Service available 24/7 but do not guarantee uninterrupted availability. We may schedule maintenance, deploy updates, or experience outages. Support is provided according to your subscription tier, as described in your order form or on our website.</p>
@@ -410,7 +415,10 @@ if (mbToggler && mbMenu) {
               <li><a href="#section-3">3. Accounts and Security</a></li>
               <li><a href="#section-4">4. Subscriptions & Billing</a></li>
               <li><a href="#section-5">5. Free Trials</a></li>
-              <li><a href="#section-6">6. Content & Data Ownership</a></li>
+              <li><a href="#section-6">6. Content, Data Ownership & AI Training</a></li>
+              <li class="toc-sub"><a href="#section-6-1">6.1 AI Model Training</a></li>
+              <li class="toc-sub"><a href="#section-6-2">6.2 AI Service Providers</a></li>
+              <li class="toc-sub"><a href="#section-6-3">6.3 Shared Model Improvements</a></li>
               <li><a href="#section-7">7. AI-Generated Output</a></li>
               <li><a href="#section-8">8. Acceptable Use</a></li>
               <li><a href="#section-9">9. Intellectual Property</a></li>
