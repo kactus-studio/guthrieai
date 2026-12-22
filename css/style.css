@@ -33,6 +33,72 @@
 }
 
 /* ============================================================
+   LIGHT MODE — PONTOS/LINHAS DO MAPA E TICKER EM VERDE ESCURO
+   ============================================================ */
+
+/* Pontos das cidades no mapa */
+.lm .night-city-dot {
+   background-color: #086838 !important;
+   box-shadow: 0 0 4px rgba(9, 104, 56, 0.55), 0 0 8px rgba(9, 104, 56, 0.25) !important;
+}
+
+/* Halo suave ao redor dos pontos */
+.lm .night-soft-glow {
+   background: radial-gradient(circle, rgba(9, 104, 56, 0.32) 0%, rgba(9, 104, 56, 0.10) 50%, rgba(0, 0, 0, 0) 80%) !important;
+}
+
+/* Hover no ponto */
+.lm .night-city-node:hover .night-city-dot {
+   background-color: #064e2a !important;
+   box-shadow: 0 0 6px #096838, 0 0 12px rgba(9, 104, 56, 0.45) !important;
+}
+
+/* Linhas de base e traçados animados do SVG */
+.lm .tracer-base-line {
+   stroke: rgba(24, 163, 94, 0.18) !important;
+}
+
+.lm .tracer-bullet-beam {
+   stroke: #0c8548 !important;
+}
+
+/* Garantia extra para qualquer line/path/polyline gerado no mapa */
+.lm .night-svg-layer line,
+.lm .night-svg-layer path,
+.lm .night-svg-layer polyline {
+   stroke: #0a7942 !important;
+}
+
+.lm .night-svg-layer .tracer-base-line {
+   stroke: rgba(9, 104, 56, 0.18) !important;
+}
+
+.lm .night-svg-layer .tracer-bullet-beam {
+   stroke: #0c914e !important;
+}
+
+/* Ticker "Live Action" */
+.lm .fomo-live-ticker {
+   background: rgba(9, 104, 56, 0.06) !important;
+   border-color: rgba(11, 153, 82, 0.25) !important;
+}
+
+.lm .fomo-live-ticker > div:first-child {
+   background-color: #096838 !important;
+   box-shadow: 0 0 6px rgba(9, 104, 56, 0.55) !important;
+}
+
+.lm .fomo-live-ticker span,
+.lm .fomo-live-ticker strong {
+   color: #096838 !important;
+}
+
+/* Base do mapa um pouco mais escura no light mode para destacar os pontos */
+.lm .map-wrapper img {
+   filter: grayscale(100%) brightness(0.65) opacity(0.45) !important;
+}
+
+/* ============================================================
    LIGHT MODE — CORREÇÃO DE CONTRASTE (TEAM / WHAT YOU GET / ETC.)
    ============================================================ */
 
